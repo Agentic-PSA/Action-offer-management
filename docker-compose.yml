@@ -1,0 +1,11 @@
+services:
+  node-mock-dev:
+    build:
+      context: ./
+      dockerfile: Dockerfile.dev
+    container_name: node-mock-dev
+    volumes:
+      - ./:/app
+    working_dir: /app
+    ports:
+      - "3000:3000"
